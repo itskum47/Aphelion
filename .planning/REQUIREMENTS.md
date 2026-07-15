@@ -58,7 +58,7 @@
 
 - F-03.1: Keyboard-driven window snapping:
   - Left/Right Half: `⌥⌘←/→`
-  - Top/Bottom Half: `⌥⌘↑/↓`  
+  - Top/Bottom Half: `⌥⌘↑/↓`
   - Fullscreen: `⌥⌘F`
   - Center (75%): `⌥⌘C`
   - Quarters (TL/TR/BL/BR): `⌥⌘U/I/J/K`

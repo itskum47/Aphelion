@@ -6,7 +6,7 @@
 MacPowerToys.xcworkspace
 ├── MacPowerToys.xcodeproj
 │   ├── App Target (Main SwiftUI app, Settings window, Onboarding)
-│   ├── MenuBar Target (lightweight, LSUIElement=YES agent)  
+│   ├── MenuBar Target (lightweight, LSUIElement=YES agent)
 │   ├── LaunchAgent Target (clipboard monitor, hotkey listener, indexer)
 │   ├── PrivilegedHelper XPC Target (hosts file, secure delete — runs as root)
 │   ├── BackgroundHelper XPC Target (sandboxed background ops)
@@ -49,7 +49,7 @@ public protocol UtilityModule: AnyObject, Sendable {
     static var moduleID: String { get }
     var displayName: String { get }
     var isEnabled: Bool { get async }
-    
+
     func start() async throws
     func stop() async
     func reset() async  // clear module state
@@ -58,16 +58,16 @@ public protocol UtilityModule: AnyObject, Sendable {
 // Module registry — managed by AppOrchestrator actor
 public actor ModuleRegistry {
     private var modules: [String: any UtilityModule] = [:]
-    
+
     public func register(_ module: any UtilityModule) {
         modules[type(of: module).moduleID] = module
     }
-    
+
     public func enable(_ id: String) async throws {
         guard let module = modules[id] else { return }
         try await module.start()
     }
-    
+
     public func disable(_ id: String) async {
         guard let module = modules[id] else { return }
         await module.stop()
@@ -84,11 +84,11 @@ public final class ServiceContainer: @unchecked Sendable {
     private let lock = NSLock()
     private var factories: [ObjectIdentifier: @Sendable () -> Any] = [:]
     private var singletons: [ObjectIdentifier: Any] = [:]
-    
+
     public func register<T>(_ type: T.Type, factory: @escaping @Sendable () -> T) {
         lock.withLock { factories[ObjectIdentifier(type)] = factory }
     }
-    
+
     public func resolve<T>(_ type: T.Type) -> T {
         lock.withLock {
             let key = ObjectIdentifier(type)

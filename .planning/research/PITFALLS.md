@@ -34,7 +34,7 @@ AXUIElementSetMessagingTimeout(element, 0.25)
 **Prevention**: Graceful fallback. Browsers (incognito), password managers, system apps may return `kAXErrorCannotComplete`. Never crash — log and skip.
 **Phase**: Window Manager module
 
-### P2.3: Permission prompt timing = high denial rate  
+### P2.3: Permission prompt timing = high denial rate
 **Prevention**: Show educational screen BEFORE calling `AXIsProcessTrustedWithOptions`. Explain what the feature does. Provide System Settings deep-link fallback:
 ```swift
 let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility")!
