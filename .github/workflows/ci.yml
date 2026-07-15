@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.0.app
+        
+      - name: Resolve Dependencies
+        run: xcodebuild -resolvePackageDependencies -workspace MacPowerToys.xcworkspace -scheme MacPowerToysApp
+        
+      - name: Build
+        run: |
+          xcodebuild build \
+            -workspace MacPowerToys.xcworkspace \
+            -scheme MacPowerToysApp \
+            -destination "platform=macOS" \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO
+            
+      - name: Test
+        run: swift test --package-path Packages/Core
