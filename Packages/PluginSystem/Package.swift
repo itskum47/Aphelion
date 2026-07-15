@@ -16,7 +16,6 @@ let package = Package(
         .testTarget(
             name: "PluginSystemTests",
             dependencies: ["PluginSystem"],
-            path: "Tests/PluginSystemTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

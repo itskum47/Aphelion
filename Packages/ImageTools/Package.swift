@@ -16,7 +16,6 @@ let package = Package(
         .testTarget(
             name: "ImageToolsTests",
             dependencies: ["ImageTools"],
-            path: "Tests/ImageToolsTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

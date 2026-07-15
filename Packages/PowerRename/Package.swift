@@ -16,7 +16,6 @@ let package = Package(
         .testTarget(
             name: "PowerRenameTests",
             dependencies: ["PowerRename"],
-            path: "Tests/PowerRenameTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

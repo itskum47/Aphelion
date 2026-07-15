@@ -16,7 +16,6 @@ let package = Package(
         .testTarget(
             name: "WindowManagerTests",
             dependencies: ["WindowManager"],
-            path: "Tests/WindowManagerTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

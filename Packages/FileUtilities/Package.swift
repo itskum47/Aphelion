@@ -19,7 +19,6 @@ let package = Package(
         .testTarget(
             name: "FileUtilitiesTests",
             dependencies: ["FileUtilities"],
-            path: "Tests/FileUtilitiesTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

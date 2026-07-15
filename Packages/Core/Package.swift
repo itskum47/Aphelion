@@ -21,7 +21,6 @@ let package = Package(
         .testTarget(
             name: "CoreTests",
             dependencies: ["Core"],
-            path: "Tests/CoreTests",
             swiftSettings: [
                 .swiftLanguageMode(.v6),
             ]
