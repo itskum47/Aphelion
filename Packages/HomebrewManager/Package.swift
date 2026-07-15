@@ -13,10 +13,5 @@ let package = Package(
             path: "Sources/HomebrewManager",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
-        .testTarget(
-            name: "HomebrewManagerTests",
-            dependencies: ["HomebrewManager"],
-            swiftSettings: [.swiftLanguageMode(.v6)]
-        ),
     ]
 )

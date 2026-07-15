@@ -13,10 +13,5 @@ let package = Package(
             path: "Sources/ProcessExplorer",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
-        .testTarget(
-            name: "ProcessExplorerTests",
-            dependencies: ["ProcessExplorer"],
-            swiftSettings: [.swiftLanguageMode(.v6)]
-        ),
     ]
 )

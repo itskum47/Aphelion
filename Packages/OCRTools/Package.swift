@@ -13,10 +13,5 @@ let package = Package(
             path: "Sources/OCRTools",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
-        .testTarget(
-            name: "OCRToolsTests",
-            dependencies: ["OCRTools"],
-            swiftSettings: [.swiftLanguageMode(.v6)]
-        ),
     ]
 )

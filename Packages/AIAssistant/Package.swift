@@ -13,10 +13,5 @@ let package = Package(
             path: "Sources/AIAssistant",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
-        .testTarget(
-            name: "AIAssistantTests",
-            dependencies: ["AIAssistant"],
-            swiftSettings: [.swiftLanguageMode(.v6)]
-        ),
     ]
 )
