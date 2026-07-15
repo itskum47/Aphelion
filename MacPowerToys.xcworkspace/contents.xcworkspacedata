@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:MacPowerToys.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/Core">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/XPCProtocols">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/CommandPalette">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/ClipboardHistory">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/WindowManager">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/OCRTools">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/ImageTools">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/PowerRename">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/FileUtilities">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/ProcessExplorer">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/PortManager">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/HostsManager">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/ScreenshotTools">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/DeveloperToolbox">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/HomebrewManager">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/AIAssistant">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/PluginSystem">
+   </FileRef>
+</Workspace>
