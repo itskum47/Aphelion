@@ -19,6 +19,6 @@ jobs:
           ./Scripts/build_dmg.sh
           
       - name: Upload Release Asset
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v3
         with:
           files: MacPowerToys.dmg
