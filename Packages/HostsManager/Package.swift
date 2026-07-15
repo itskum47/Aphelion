@@ -19,7 +19,6 @@ let package = Package(
         .testTarget(
             name: "HostsManagerTests",
             dependencies: ["HostsManager"],
-            path: "Tests/HostsManagerTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

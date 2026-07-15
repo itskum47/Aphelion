@@ -16,7 +16,6 @@ let package = Package(
         .testTarget(
             name: "CommandPaletteTests",
             dependencies: ["CommandPalette"],
-            path: "Tests/CommandPaletteTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

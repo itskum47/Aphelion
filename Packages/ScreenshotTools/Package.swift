@@ -16,7 +16,6 @@ let package = Package(
         .testTarget(
             name: "ScreenshotToolsTests",
             dependencies: ["ScreenshotTools"],
-            path: "Tests/ScreenshotToolsTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

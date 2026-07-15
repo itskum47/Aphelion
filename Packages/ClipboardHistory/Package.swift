@@ -16,7 +16,6 @@ let package = Package(
         .testTarget(
             name: "ClipboardHistoryTests",
             dependencies: ["ClipboardHistory"],
-            path: "Tests/ClipboardHistoryTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

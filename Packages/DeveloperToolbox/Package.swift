@@ -16,7 +16,6 @@ let package = Package(
         .testTarget(
             name: "DeveloperToolboxTests",
             dependencies: ["DeveloperToolbox"],
-            path: "Tests/DeveloperToolboxTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

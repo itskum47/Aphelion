@@ -16,7 +16,6 @@ let package = Package(
         .testTarget(
             name: "PortManagerTests",
             dependencies: ["PortManager"],
-            path: "Tests/PortManagerTests",
             swiftSettings: [.swiftLanguageMode(.v6)]
         ),
     ]

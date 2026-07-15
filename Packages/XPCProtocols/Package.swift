@@ -22,7 +22,6 @@ let package = Package(
         .testTarget(
             name: "XPCProtocolsTests",
             dependencies: ["XPCProtocols"],
-            path: "Tests/XPCProtocolsTests",
             swiftSettings: [
                 .swiftLanguageMode(.v6),
             ]
